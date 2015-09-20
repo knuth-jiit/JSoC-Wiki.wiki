@@ -10,3 +10,5 @@
     - [6. Text Detection and Character Recognition in Scene Images with Unsupervised Feature Learning](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%236:-Text-Detection-and-Character-Recognition-in-Scene-Images-with-Unsupervised-Feature-Learning)
     - [7. Online Messenger](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%237:-Online-Messenger)
     - [8. Projects based on Bipartite Matching and Maximum Flow Algorithms](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%238:-Projects-based-on-Bipartite-Matching-and-Maximum-Flow-Algorithms)
+    - [9. API for a Website](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%239:-API-for-a-Website)
+    - [10. WebChat](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2310:-WebChat)
