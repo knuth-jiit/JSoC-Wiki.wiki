@@ -3,5 +3,10 @@
 * [Guidelines for Mentors](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-Guidelines-for-Mentors)
 * Projects
     - [1. Cyberoam Utility Tools](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%231:-Cyberoam-Utility-Tools)
-    - [2. Drop-it]()
+    - [2. Drop-it](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%232:-Drop-it)
     - [3. LongClaw](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%233:-LongClaw)
+    - [4. Image Editor using openCV](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%234:-Image-Editor-using-OpenCV)
+    - [5. Knuth Programming Hub Official App (Android)](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%235:-Knuth-Programming-Hub-Official-App-(Android))
+    - [6. Text Detection and Character Recognition in Scene Images with Unsupervised Feature Learning](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%236:-Text-Detection-and-Character-Recognition-in-Scene-Images-with-Unsupervised-Feature-Learning)
+    - [7. Online Messenger](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%237:-Online-Messenger)
+    - [8. Projects based on Bipartite Matching and Maximum Flow Algorithms](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%238:-Projects-based-on-Bipartite-Matching-and-Maximum-Flow-Algorithms)
