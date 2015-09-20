@@ -4,4 +4,4 @@
 * Projects
     - [1. Cyberoam Utility Tools](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%231:-Cyberoam-Utility-Tools)
     - [2. Drop-it]()
-    - [3. LongClaw](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%232:-LongClaw)
+    - [3. LongClaw](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%233:-LongClaw)
