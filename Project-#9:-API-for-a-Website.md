@@ -1,0 +1,4 @@
+* **Description**: Facebook Graph API, Youtube API, Google Analytics API,  Google Maps API are some APIs which are widely used by the Web Developers on their site. The focus of this project will be to implement an API of a popular site like HackerEarth or HackerRank or any other (yet to be decided) site so that other people can use this API for their own sites. Data will be scrapped from the site and then it will be feeded to the database which will then be used to build an API.
+* **Languages**: HTML, CSS, Javascript, Python, any Relational Database , for e.g: MySQL.
+* **Difficulty**: Easy
+* **Mentors**: [Shubham Aggarwal](https://github.com/shubh49)
