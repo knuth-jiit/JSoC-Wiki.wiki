@@ -13,6 +13,7 @@
     - [9. API for a Website](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%239:-API-for-a-Website)
     - [10. WebChat](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2310:-WebChat)
     - [11. AI(Aritificial Intelligence) Game](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2311:-AI(Aritificial-Intelligence)Game)
+    - [12. AutoUpdates from fileserver](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2312:-AutoUpdates-from-fileserver)
     - [13. Property Finder](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2313:-Property-Finder)
     - [14. Automated Essay Grading](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2314:-Automated-Essay-Grading)
     - [15. File sharing Client for JIIT](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2315:-File-sharing-Client-for-JIIT)
