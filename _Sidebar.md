@@ -21,3 +21,8 @@
     - [17. Android Application For Students](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2317:-Android-Application-For-Students)
     - [18. JIIT Event scheduling app](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2318:-JIIT-Event-scheduling-app)
     - [19. Senior Junior Finder](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2319:-Senior-junior-finder)
+    - [20. Search Engine](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2320:-Search-Engine)
+    - [21. Jaypee Online Judge (JOJ)](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2321:-Jaypee-Online-Judge-(JOJ))
+    - [22. Android library for the thread & process handling and smart UI](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2322:-Android-library-for-the-thread-&-process-handling-and-smart-UI)
+    - [23. BRAILLE VOICE](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2323:-BRAILLE-VOICE)
+    - [24. Comparing site](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2324:-Comparing-site)
