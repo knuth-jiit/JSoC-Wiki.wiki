@@ -26,3 +26,5 @@
     - [22. Android library for the thread & process handling and smart UI](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2322:-Android-library-for-the-thread-&-process-handling-and-smart-UI)
     - [23. BRAILLE VOICE](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2323:-BRAILLE-VOICE)
     - [24. Comparing site](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2324:-Comparing-site)
+    - [25. Android Chat Application](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2325:-Android-Chat-Application)
+    - [26. Jarvis (Voice Controlled System)](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2324:-Jarvis-(Voice-Controlled-System))
