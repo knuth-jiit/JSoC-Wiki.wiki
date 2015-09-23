@@ -28,3 +28,4 @@
     - [24. Comparing site](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2324:-Comparing-site)
     - [25. Android Chat Application](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2325:-Android-Chat-Application)
     - [26. Jarvis (Voice Controlled System)](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2326:-Jarvis-(Voice-Controlled-System))
+    - [27. Game Development using Python](https://github.com/knuth-jiit/JSoC-Wiki/wiki/Project-%2327:-Game-Development-using-Python)
